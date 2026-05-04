@@ -1764,15 +1764,17 @@ section {
 }
 
 .mobile-nav-cta {
-    margin-top: 20px;
-    background: var(--primary);
+    margin: 20px 0 10px;
+    background: var(--primary) !important;
     color: var(--white) !important;
     text-align: center;
-    padding: 16px !important;
+    padding: 18px !important;
     border-radius: var(--radius-md);
-    font-weight: 700;
+    font-weight: 800;
     font-size: 1.1rem;
-    box-shadow: 0 10px 20px rgba(30, 64, 175, 0.3);
+    box-shadow: 0 10px 20px rgba(30, 64, 175, 0.4);
+    display: block;
+    width: 100%;
 }
 
 .mobile-nav-cta:hover {
@@ -1873,9 +1875,14 @@ section {
         gap: 20px;
     }
 
+    .hero-bg-glow,
+    .visual-blob {
+        display: none !important;
+    }
+
     .hero {
-        background: #010204;
-        background: radial-gradient(circle at center, #070d21 0%, #010204 100%);
+        background: #010204 !important;
+        background: radial-gradient(circle at center, #0B112B 0%, #010204 100%) !important;
     }
 }
 
